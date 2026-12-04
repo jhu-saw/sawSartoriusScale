@@ -7,8 +7,16 @@ MacOS.  This repository provides a core component as well as:
 * Example application with Qt based GUI
 * ROS node (also with Qt based GUI)
 
+# License
+
+You may use the SAW-authored code under either the [MIT License](LICENSE) or the
+[CISST Software License Agreement](LICENSE-CISST), at your option.
+`LicenseRef-CISST` in source headers refers to `LICENSE-CISST`.
+
+The [Sartorius manual](manual/Sartorius-CP-Gem-Plus-Series.pdf) is copyrighted
+by Sartorius AG and carries its own notice in the PDF.
+
 # Links
- * License: http://github.com/jhu-cisst/cisst/blob/master/license.txt
  * JHU-LCSR software: http://jhu-lcsr.github.io/software/
 
 # Dependencies
